@@ -4,8 +4,8 @@ A full-stack app to manage sales leads: authentication, a live dashboard, lead C
 
 **Stack:** Next.js 14 (App Router, REST route handlers) · React + TypeScript · Supabase (PostgreSQL + Auth) · Tailwind CSS · Git/GitHub · Vercel
 
-- GitHub repository: `<add your repo link>`
-- Live application: `<add your Vercel link>`
+- GitHub repository: `<https://github.com/Aditisahu2501/lead-management-system>`
+- Live application: `<https://lead-management-system-blush-kappa.vercel.app>`
 
 ## Features
 - Register, log in, log out; `/dashboard` and `/leads` are protected by middleware
